@@ -1,0 +1,97 @@
+[
+  {
+    "ContainingType": "Atividade_Empresa.Controllers.EmpresaController",
+    "Method": "BuscarTodos",
+    "RelativePath": "api/empresa",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "razaoSocial",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "nomeFantasia",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "cnpj",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Atividade_Empresa.Controllers.EmpresaController",
+    "Method": "BuscarPorId",
+    "RelativePath": "api/empresa/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Atividade_Empresa.Controllers.EmpresaController",
+    "Method": "Atualizar",
+    "RelativePath": "api/empresa/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "atualizarEmpresa",
+        "Type": "Atividade_Empresa.Models.DTO.EmpresaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Atividade_Empresa.Controllers.EmpresaController",
+    "Method": "Deletar",
+    "RelativePath": "api/empresa/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Atividade_Empresa.Controllers.EmpresaController",
+    "Method": "Criar",
+    "RelativePath": "api/empresa/cadastro",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "novaEmpresa",
+        "Type": "Atividade_Empresa.Models.Empresa",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

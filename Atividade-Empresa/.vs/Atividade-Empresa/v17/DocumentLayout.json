@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2023202060041\\Documents\\PABD\\Atividade-Empresa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B3168F0-C30A-4846-BFCE-363A484587D5}|Atividade-Empresa.csproj|c:\\users\\2023202060041\\documents\\pabd\\atividade-empresa\\controllers\\empresacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B3168F0-C30A-4846-BFCE-363A484587D5}|Atividade-Empresa.csproj|solutionrelative:controllers\\empresacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B3168F0-C30A-4846-BFCE-363A484587D5}|Atividade-Empresa.csproj|c:\\users\\2023202060041\\documents\\pabd\\atividade-empresa\\models\\dto\\empresadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B3168F0-C30A-4846-BFCE-363A484587D5}|Atividade-Empresa.csproj|solutionrelative:models\\dto\\empresadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B3168F0-C30A-4846-BFCE-363A484587D5}|Atividade-Empresa.csproj|c:\\users\\2023202060041\\documents\\pabd\\atividade-empresa\\models\\empresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B3168F0-C30A-4846-BFCE-363A484587D5}|Atividade-Empresa.csproj|solutionrelative:models\\empresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Empresa.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060041\\Documents\\PABD\\Atividade-Empresa\\Models\\Empresa.cs",
+              "RelativeDocumentMoniker": "Models\\Empresa.cs",
+              "ToolTip": "C:\\Users\\2023202060041\\Documents\\PABD\\Atividade-Empresa\\Models\\Empresa.cs",
+              "RelativeToolTip": "Models\\Empresa.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA8wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T01:26:37.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpresaController.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060041\\Documents\\PABD\\Atividade-Empresa\\Controllers\\EmpresaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmpresaController.cs",
+              "ToolTip": "C:\\Users\\2023202060041\\Documents\\PABD\\Atividade-Empresa\\Controllers\\EmpresaController.cs",
+              "RelativeToolTip": "Controllers\\EmpresaController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwEsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:12:15.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmpresaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060041\\Documents\\PABD\\Atividade-Empresa\\Models\\DTO\\EmpresaDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\EmpresaDTO.cs",
+              "ToolTip": "C:\\Users\\2023202060041\\Documents\\PABD\\Atividade-Empresa\\Models\\DTO\\EmpresaDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\EmpresaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T00:03:03.69Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
